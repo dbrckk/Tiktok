@@ -1,0 +1,10 @@
+/node_modules/
+/dist/
+/arena.sqlite*
+/arena-demo.sqlite*
+/arena-test.sqlite*
+.env
+.env.*
+!.env.example
+*.sqlite*
+*.jsonl

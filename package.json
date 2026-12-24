@@ -1,0 +1,30 @@
+{
+  "name": "robot-arena",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "node --watch src/server.ts",
+    "start": "node src/server.ts",
+    "build": "tsc --noEmit && vite build",
+    "test": "node --test src/*.test.ts",
+    "backup": "node src/storage.ts backup",
+    "restore": "node src/storage.ts restore",
+    "test:burst": "node scripts/burst.mjs",
+    "test:endurance": "node scripts/endurance.mjs",
+    "test:browser": "node scripts/browser.mjs"
+  },
+  "dependencies": {
+    "pixi.js": "^8.24.0",
+    "vite": "^7.3.0",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/ws": "^8.18.1",
+    "playwright-core": "^1.66.1",
+    "typescript": "^5.9.3"
+  }
+}
