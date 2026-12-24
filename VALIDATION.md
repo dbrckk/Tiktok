@@ -11,7 +11,7 @@ The checks below used Node.js 24 and headless Chromium on Linux. All participant
 | HTTP to visible scene | 10,000 comments and 1,000 finalized gift events at 1080 × 1920. 1,000 acknowledgements, zero expired and zero combat activations in visual-only mode |
 | Local acknowledgement times | Median 70 ms, p95 150 ms. Target below 500 ms at p95 |
 | Storage | V5 migration preserved the test payout. Offline V6 backup and restore passed SQLite integrity checks and retained the test quantity of four |
-| Endurance | A development run reached 64 minutes, 56 battles and 296 gift units with zero recorded errors or expirations. Median sampled frame rate was 29 FPS. The environment stopped before the two-hour target |
+| Endurance | Passed on release fd7dfcf. Two continuous hours, 104 battles, 5,561 comments and 609 simulated gifts. Zero browser errors and zero expired acknowledgements. Median 30 FPS, minimum 28 FPS across 240 samples. Peak server RSS 94.85 MiB |
 
 The gift test measures the time from local server receipt to the first browser scene reporting an individual or grouped presentation. It excludes upstream provider delay, encoding, distribution and playback. The aggregate count does not mean each sender appeared individually. Repeated chat commands are subject to cooldowns.
 
